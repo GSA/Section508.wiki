@@ -14,7 +14,7 @@ MEANINGFUL IMAGES
 * Get the descriptions from the content owner. Content owners are the best resource for text descriptions since they know what information they want conveyed by the image.
 * ALL images must have the alt attribute. If it is a decorative image, alt="". 
   * One of the best ways to determine alt text is the question "What text would I put here instead of the picture?" 
-  * Webaim's text description guidance for what it should be and when to use it: https://webaim.org/techniques/alttext/
+  * [Webaim's text description guidance](https://webaim.org/techniques/alttext/) for what it should be and when to use it: https://webaim.org/techniques/alttext/
   * W3C's Alt decision tree provides guidance on how to describe images.
 * There are other techniques that can be used, but for valid HTML5, IMG must have an alt attribute.
 * The Accessible Name and Accessible Description for images is computed per HTML Accessibility API Mappings for images.
