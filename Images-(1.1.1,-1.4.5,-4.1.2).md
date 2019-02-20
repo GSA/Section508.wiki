@@ -5,9 +5,9 @@ MEANINGFUL IMAGES
 **Designers:**
 * Get the descriptions from the content owner. Content owners are the best resource for text descriptions since they know what information they want to be conveyed by the image.
 * All images must have descriptions:
-* * One of the best ways to determine alt text is the question "What text would I put here instead of the picture?" 
-* Webaim's text description guidance for what it should be and when to use it: https://webaim.org/techniques/alttext/
-* W3C's Alt decision tree provides guidance on how to describe images.
+  * One of the best ways to determine alt text is the question "What text would I put here instead of the picture?" 
+  * Webaim's text description guidance for what it should be and when to use it: https://webaim.org/techniques/alttext/
+  * W3C's Alt decision tree provides guidance on how to describe images.
 * Provide (text) equivalent descriptions for images and pass them along to the developer(s)
 
 **Developers:**
