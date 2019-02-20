@@ -31,10 +31,7 @@ MEANINGFUL IMAGES
 
 * aria-describedby (must reference the ID of supporting information for the image description)
         `<img src="/plus.png" aria-label="close or open branch" aria-describedby="plus-expand">`
-
-            ...
-
-         `<p id="plus-expand">Use the right arrow key to expand and the left arrow key to collapse. </p>`
+        `<p id="plus-expand">Use the right arrow key to expand and the left arrow key to collapse. </p>`
 
 * title
               `<img src="/whitehouse.jpg" title="White House south entrance">`
