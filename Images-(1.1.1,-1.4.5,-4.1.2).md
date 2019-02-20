@@ -1,8 +1,9 @@
-1.1.1 Non-text Content - All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. 
+# 1.1.1 Non-text Content
+All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. 
  
-MEANINGFUL IMAGES
+## MEANINGFUL IMAGES
 
-**Designers:**
+### **Designers:**
 * Get the descriptions from the content owner. Content owners are the best resource for text descriptions since they know what information they want to be conveyed by the image.
 * All images must have descriptions:
   * One of the best ways to determine alt text is the question "What text would I put here instead of the picture?" 
@@ -10,7 +11,7 @@ MEANINGFUL IMAGES
   * W3C's Alt decision tree provides guidance on how to describe images.
 * Provide (text) equivalent descriptions for images and pass them along to the developer(s)
 
-**Developers:**
+### **Developers:**
 * Get the descriptions from the content owner. Content owners are the best resource for text descriptions since they know what information they want conveyed by the image.
 * ALL images must have the alt attribute. If it is a decorative image, alt="". 
   * One of the best ways to determine alt text is the question "What text would I put here instead of the picture?" 
