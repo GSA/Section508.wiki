@@ -19,10 +19,10 @@ MEANINGFUL IMAGES
 * There are other techniques that can be used, but for valid HTML5, IMG must have an alt attribute.
 * The Accessible Name and Accessible Description for images is computed per HTML Accessibility API Mappings for images.
 
-* alt 
+* [alt](https://www.ssa.gov/accessibility/andi/help/developerguide.html#alt) 
        `<img src="/whitehouse.jpg" alt="White House south entrance">`
 
-* `a`ria-labelledby (must reference the ID of the image description)
+* [`a`ria-labelledby](https://www.ssa.gov/accessibility/andi/help/developerguide.html#aria-labelledby) (must reference the ID of the image description)
         `<img aria-labelledby="steps" src="white-house-steps.jpg">`
         ...
         `<p id="steps">The President waited on the White House front steps for the ambassador to arrive.</p>`
