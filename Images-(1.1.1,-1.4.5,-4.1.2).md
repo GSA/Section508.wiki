@@ -19,28 +19,30 @@ MEANINGFUL IMAGES
 * There are other techniques that can be used, but for valid HTML5, IMG must have an alt attribute.
 * The Accessible Name and Accessible Description for images is computed per HTML Accessibility API Mappings for images.
 
-alt 
+* alt 
        `<img src="/whitehouse.jpg" alt="White House south entrance">`
 
-`a`ria-labelledby (must reference the ID of the image description)
-        <img aria-labelledby="steps" src="white-house-steps.jpg">
+* `a`ria-labelledby (must reference the ID of the image description)
+        `<img aria-labelledby="steps" src="white-house-steps.jpg">`
         ...
-        <p id="steps">The President waited on the White House front steps for the ambassador to arrive.</p>
-aria-label (contains the description)
-        <img aria-label="home" src="/whitehouse.png">
+        `<p id="steps">The President waited on the White House front steps for the ambassador to arrive.</p>`
+* aria-label (contains the description)
+        `<img aria-label="home" src="/whitehouse.png">`
 
-aria-describedby (must reference the ID of supporting information for the image description)
-        <img src="/plus.png" aria-label="close or open branch" aria-describedby="plus-expand">
+* aria-describedby (must reference the ID of supporting information for the image description)
+        `<img src="/plus.png" aria-label="close or open branch" aria-describedby="plus-expand">`
 
             ...
 
-         <p id="plus-expand">Use the right arrow key to expand and the left arrow key to collapse. </p>
+         `<p id="plus-expand">Use the right arrow key to expand and the left arrow key to collapse. </p>`
 
-title
-              <img src="/whitehouse.jpg" title="White House south entrance">
-When title is provided with alt, aria-labelledby, or aria-label, the value of title is computed as the accessible description. 
-<img src="/whitehouse.jpg" alt="White House south entrance" title="view from south lawn">
-If title and aria-describedby are both provided, aria-describedby is the accessible description and title is ignored.
+* title
+              `<img src="/whitehouse.jpg" title="White House south entrance">`
+
+   * When title is provided with alt, aria-labelledby, or aria-label, the value of title is computed as the accessible description. 
+      * `<img src="/whitehouse.jpg" alt="White House south entrance" title="view from south lawn">`
+   * If title and aria-describedby are both provided, aria-describedby is the accessible description and title is ignored.
+
 DECORATIVE IMAGES
 Designers:
 these convey no meaning for any user
