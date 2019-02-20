@@ -22,18 +22,18 @@ MEANINGFUL IMAGES
 * [alt](https://www.ssa.gov/accessibility/andi/help/developerguide.html#alt) 
        `<img src="/whitehouse.jpg" alt="White House south entrance">`
 
-* [`a`ria-labelledby](https://www.ssa.gov/accessibility/andi/help/developerguide.html#aria-labelledby) (must reference the ID of the image description)
-        `<img aria-labelledby="steps" src="white-house-steps.jpg">`
-        ...
+* [aria-labelledby](https://www.ssa.gov/accessibility/andi/help/developerguide.html#aria-labelledby) (must reference the ID of the image description)
+        `<img aria-labelledby="steps" src="white-house-steps.jpg">`,
+    
         `<p id="steps">The President waited on the White House front steps for the ambassador to arrive.</p>`
-* aria-label (contains the description)
+* [aria-label](https://www.ssa.gov/accessibility/andi/help/developerguide.html#aria-label) (contains the description)
         `<img aria-label="home" src="/whitehouse.png">`
 
-* aria-describedby (must reference the ID of supporting information for the image description)
+* [aria-describedby](https://www.ssa.gov/accessibility/andi/help/developerguide.html#aria-describedby) (must reference the ID of supporting information for the image description)
         `<img src="/plus.png" aria-label="close or open branch" aria-describedby="plus-expand">`
         `<p id="plus-expand">Use the right arrow key to expand and the left arrow key to collapse. </p>`
 
-* title
+* [title](https://www.ssa.gov/accessibility/andi/help/developerguide.html#title)
               `<img src="/whitehouse.jpg" title="White House south entrance">`
 
    * When title is provided with alt, aria-labelledby, or aria-label, the value of title is computed as the accessible description. 
