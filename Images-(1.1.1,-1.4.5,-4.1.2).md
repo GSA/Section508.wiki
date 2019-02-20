@@ -41,15 +41,19 @@ MEANINGFUL IMAGES
    * If title and aria-describedby are both provided, aria-describedby is the accessible description and title is ignored.
 
 DECORATIVE IMAGES
-Designers:
-these convey no meaning for any user
-identify decorative content for developers
-Developers:
-alt="" 
-            <img src="decorative_1.gif" alt="">
 
-role ="presentation" (not as widely supported)
-            <img src="border.png" role="presentation">
+Designers:
+* these convey no meaning for any user
+* identify decorative content for developers
+
+Developers:
+* alt="" 
+            `<img src="decorative_1.gif" alt="">`
+
+* role ="presentation" (not as widely supported)
+            `<img src="border.png" role="presentation">`
+
+
 1.4.5 Images of Text - If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text
 Customizable: The image of text can be visually customized to the user's requirements;
 
